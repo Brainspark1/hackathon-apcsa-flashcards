@@ -10,5 +10,3 @@ Nihaal Garud (Brainspark1) - `index.html`, `style.css`
 Zachary Albers (UnfullStack) - `script.js`, `README.md`
 
 Nirmala Ramakrishnan - Instructor
-
-**Link: brainspark1.github.io/hackathon-apcsa-flashcards**
