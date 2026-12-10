@@ -125,4 +125,6 @@ function updateCard() {
 	document.getElementById("total-number").textContent = cards.length;
 }
 
-updateCard();
+window.addEventListener("load", () => {
+	updateCard();
+});
