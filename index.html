@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>AP CSA Flashcards</title>
+    	<link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+      <h1 id="header">AP CSA Review flashcards</h1>
+
+      <div id="cards-mastered">
+        <h2 class="stat-number" id="mastered-number">0</h2>
+        <h2 class="stat-label" id="mastered-label">Cards Mastered</h2>
+      </div>
+      <div id="cards-not-mastered">
+        <h2 class="stat-number" id="review-number">0</h2>
+        <h2 class="stat-label" id="review-label">Cards that need review</h2>
+      </div>
+      <div id="total-cards">
+        <h2 class="stat-number" id="total-number">10</h2>
+        <h2 class="stat-label" id="total-label">Total Cards</h2>
+      </div>
+    	<h3 id="card-#">Card 1 out of 10</h3>
+      <div id="flashcard-layout">
+          <button id="last-card" onclick="previousCard()">Previous Card</button>
+          <div id="current-flashcard">
+						<h4 id="card-content"></h4>
+          </div>
+          <button id=next-card onclick="nextCard()">Next Card</button>
+      </div>
+      <div id="button-panel" style="display: flex; gap: 5px;">
+        	<button id="flip" onclick="flip()">Flip</button>
+          <button id="mastered" onclick="markMastered()">✓ Mastered</button>
+        	<button id="review" onclick="markWorking()">Needs Review</button>
+      </div>
+                            
+      <script src="script.js"></script>
+  </body>
+</html>
