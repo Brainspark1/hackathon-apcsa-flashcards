@@ -54,7 +54,7 @@ let cards = [
 
 let card_index = 0;
 let flipped = false;
-let text = "";
+let text = cards[0]["front"];
 
 function nextCard() {
 	flipped = false;
